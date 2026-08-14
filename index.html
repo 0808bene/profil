@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Dr. Teresia Benedikta Mote - Medical Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f7fafc",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary-fixed": "#001d35",
+                        "secondary-fixed-dim": "#bcc9cd",
+                        "surface-container-high": "#e5e9eb",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c0c8cb",
+                        "inverse-surface": "#2d3133",
+                        "secondary-container": "#d8e5ea",
+                        "secondary-fixed": "#d8e5ea",
+                        "on-primary": "#ffffff",
+                        "primary": "#396471",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#26496b",
+                        "tertiary-fixed-dim": "#a8c9f2",
+                        "outline": "#71787b",
+                        "surface-tint": "#396471",
+                        "secondary": "#546065",
+                        "on-primary-fixed": "#001f27",
+                        "background": "#f7fafc",
+                        "on-tertiary-container": "#436588",
+                        "surface-dim": "#d7dadc",
+                        "on-surface-variant": "#41484b",
+                        "on-primary-fixed-variant": "#1f4c59",
+                        "surface-bright": "#f7fafc",
+                        "surface-container": "#ebeef0",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#a1cedc",
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary-fixed": "#d0e4ff",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#cae1ff",
+                        "on-surface": "#181c1e",
+                        "primary-container": "#b9e6f5",
+                        "primary-fixed-dim": "#a1cedc",
+                        "on-primary-container": "#3d6875",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#bdeaf9",
+                        "on-secondary-container": "#5a666b",
+                        "on-background": "#181c1e",
+                        "on-secondary-fixed-variant": "#3d494d",
+                        "tertiary": "#406184",
+                        "surface-container-low": "#f1f4f6",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#111d21"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "section-gap": "120px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-md": ["Manrope"],
+                        "headline-sm": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "caption": ["Inter"],
+                        "display-lg-mobile": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .ambient-shadow {
+            box-shadow: 0 4px 20px rgba(22, 59, 92, 0.05);
+        }
+        .ambient-shadow-hover:hover {
+            box-shadow: 0 8px 30px rgba(22, 59, 92, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased">
+<!-- Navbar -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md shadow-sm dark:shadow-none w-full sticky top-0 z-50 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="text-headline-sm font-headline-md font-bold text-primary dark:text-primary-fixed">
+                Dr. Teresia Benedikta Mote
+            </div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md" href="#home">Home</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:bg-surface-variant/50 dark:hover:bg-surface-container-highest/50 rounded-lg px-2 py-1 text-label-md font-label-md" href="#about">About</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:bg-surface-variant/50 dark:hover:bg-surface-container-highest/50 rounded-lg px-2 py-1 text-label-md font-label-md" href="#education">Education</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:bg-surface-variant/50 dark:hover:bg-surface-container-highest/50 rounded-lg px-2 py-1 text-label-md font-label-md" href="#learning">Learning</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:bg-surface-variant/50 dark:hover:bg-surface-container-highest/50 rounded-lg px-2 py-1 text-label-md font-label-md" href="#focus">Focus</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:bg-surface-variant/50 dark:hover:bg-surface-container-highest/50 rounded-lg px-2 py-1 text-label-md font-label-md" href="#contact">Contact</a>
+</nav>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-lg text-label-md font-label-md hover:bg-primary/90 transition-colors">
+                View My Portfolio
+            </button>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="home">
+<!-- Decorative Background Shape -->
+<div class="absolute top-0 right-0 -z-10 w-2/3 h-full bg-primary-container/20 rounded-bl-full opacity-50 blur-3xl"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="fade-in-up visible">
+<h2 class="text-primary font-label-md text-label-md tracking-widest uppercase mb-4">Obstetrician &amp; Gynecologist</h2>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6">
+                        dr. Teresia Benedikta Mote
+                    </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8 max-w-xl">
+                        A medical professional dedicated to continuous learning, compassionate care, and excellence in women's health.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg text-label-md font-label-md hover:bg-primary/90 transition-colors shadow-sm">
+                            Explore My Journey
+                        </button>
+<button class="bg-primary-container text-on-primary-container px-8 py-3 rounded-lg text-label-md font-label-md hover:bg-primary-container/80 transition-colors">
+                            View Learning Showcase
+                        </button>
+</div>
+</div>
+<div class="relative fade-in-up delay-200 visible">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden bg-surface-variant relative ambient-shadow z-10">
+<img alt="Dr. Teresia Portrait" class="w-full h-full object-cover" data-alt="A professional portrait of a female doctor, Obstetrician and Gynecologist, wearing a white coat over a light blue scrubs. She is standing in a bright, modern, minimalist clinical setting with soft natural light streaming in. The background features subtle organic shapes in light blue and soft gray, reinforcing a clean, serene, and trustworthy medical portfolio aesthetic. The overall mood is approachable, highly competent, and compassionate." src="https://lh3.googleusercontent.com/d/1SbQ5S36AB7VLPOywwssmYZoAvApeymyu">
+</div>
+<!-- Organic decorative shapes behind portrait -->
+<div class="absolute -bottom-8 -left-8 w-64 h-64 bg-primary-fixed rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-pulse"></div>
+<div class="absolute -top-8 -right-8 w-48 h-48 bg-secondary-container rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-pulse delay-700"></div>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest border-t border-surface-variant/30" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-5 fade-in-up visible">
+<h2 class="text-headline-md font-headline-md text-primary mb-6">About Me</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">
+                        Hi, I'm dr. Teresia Benedikta Mote. I am an Obstetrician and Gynecologist with a strong commitment to continuous learning and professional development. My practice is grounded in providing evidence-based, compassionate care while constantly seeking to expand my clinical expertise.
+                    </p>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        I believe that modern medicine requires an ongoing journey of education to ensure the highest standard of care for women across all stages of life.
+                    </p>
+</div>
+<div class="md:col-span-6 md:col-start-7 fade-in-up delay-200 visible">
+<!-- Bento Grid for Highlights -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface p-6 rounded-xl ambient-shadow-hover transition-shadow duration-300 border border-surface-variant/50">
+<span class="material-symbols-outlined text-primary mb-3 text-[32px]" style="font-variation-settings: 'FILL' 1;">pregnant_woman</span>
+<h3 class="text-label-md font-label-md text-on-surface mb-1">Specialty</h3>
+<p class="text-caption font-caption text-secondary">Obstetrics &amp; Gynecology</p>
+</div>
+<div class="bg-primary-container/30 p-6 rounded-xl ambient-shadow-hover transition-shadow duration-300 border border-primary-container/50">
+<span class="material-symbols-outlined text-primary mb-3 text-[32px]" style="font-variation-settings: 'FILL' 1;">local_library</span>
+<h3 class="text-label-md font-label-md text-on-surface mb-1">Focus</h3>
+<p class="text-caption font-caption text-secondary">Continuous Learning</p>
+</div>
+<div class="bg-surface p-6 rounded-xl ambient-shadow-hover transition-shadow duration-300 border border-surface-variant/50">
+<span class="material-symbols-outlined text-primary mb-3 text-[32px]" style="font-variation-settings: 'FILL' 1;">female</span>
+<h3 class="text-label-md font-label-md text-on-surface mb-1">Dedication</h3>
+<p class="text-caption font-caption text-secondary">Women's Health</p>
+</div>
+<div class="bg-surface p-6 rounded-xl ambient-shadow-hover transition-shadow duration-300 border border-surface-variant/50">
+<span class="material-symbols-outlined text-primary mb-3 text-[32px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h3 class="text-label-md font-label-md text-on-surface mb-1">Growth</h3>
+<p class="text-caption font-caption text-secondary">Professional Development</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-on-surface w-full">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto gap-gutter">
+<div class="text-headline-sm font-headline-md font-bold text-on-primary">
+                    Dr. Teresia Benedikta Mote
+                </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-surface-variant dark:text-outline-variant hover:text-primary-fixed-dim transition-colors text-label-md font-label-md" href="#">Privacy Policy</a>
+<a class="text-surface-variant dark:text-outline-variant hover:text-primary-fixed-dim transition-colors text-label-md font-label-md" href="#">Terms of Service</a>
+<a class="text-surface-variant dark:text-outline-variant hover:text-primary-fixed-dim transition-colors text-label-md font-label-md" href="#">Professional Credentials</a>
+</div>
+<div class="text-surface-variant text-caption font-caption">
+                    © 2026 Dr. Teresia Benedikta Mote, MD, Obgyn. All rights reserved.
+                </div>
+</div>
+</footer>
+</main>
+<script>
+        // Simple scroll animation observer
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach((elem) => {
+            observer.observe(elem);
+        });
+    </script>
+
+
+</body></html>
